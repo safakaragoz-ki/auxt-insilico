@@ -1,0 +1,8 @@
+defaults:
+  - base
+
+job_name: "HH103_mono_apo_s2"
+
+protein_inputs:
+  A:
+    fasta_file: sequences/AuxT_HH103_401aa.fasta

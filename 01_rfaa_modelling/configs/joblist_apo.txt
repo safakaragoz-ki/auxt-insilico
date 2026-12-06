@@ -1,0 +1,6 @@
+HH103_mono_apo_s1 1
+HH103_mono_apo_s2 2
+HH103_mono_apo_s3 3
+HH103_dimer_apo_s1 1
+HH103_dimer_apo_s2 2
+HH103_dimer_apo_s3 3
